@@ -1,9 +1,10 @@
 # Black Rose Digital — brand basics
 
 ## Logo
-- **Mark:** a geometric black rose. Five outer petals in ink, five inner petals in rose red, a single spiral at the centre.
-- **Files:** `logo-mark-dark.svg` / `logo-wordmark-dark.svg` for light backgrounds; `-light` versions for dark backgrounds.
-- **Clear space:** at least half the mark's width on every side. Smallest size: 20 px.
+- **Mark:** the BR monogram seal. A black rounded tile with the letters BR, and a rose-red disc on the top-right corner holding a single white spiral rose.
+- **Files:** `logo-mark.svg` and `logo-wordmark.svg` for light backgrounds; the `-reversed` versions (light tile) for dark backgrounds.
+- **Clear space:** at least a quarter of the tile's width on every side. Smallest size: 16 px (favicon).
+- **Fonts in the SVGs:** the letters use Sora Bold. Before printing or sending to a designer, convert the text to outlines so it renders without the font installed.
 
 ## Colours
 | Name | Hex | Use |
