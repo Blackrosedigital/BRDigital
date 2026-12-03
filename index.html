@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Rose Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a studio website selling a fixed-price build to bank and FMI buyers
+   IDEA a settlement instruction: two legs, asset and cash, meeting on one rail at the moment of finality
+   PICTURE ten sprint days drawn as a settlement rail; asset leg and cash leg converge on day 10, "settled"
+   COLOUR brand: black-rose ink #0f0d12 field, white, blush #fbeef1, rose #c41e4a for action and finality
+   TYPE Sora 600 display + Inter text; the rose mark leads the wordmark
+   LAYOUT laptop: ink band with title left-top and the rail full width beneath; phone: title, rail, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#0f0d12,#f4eff2);--mute:light-dark(#5b5866,#b3aab4);--sky:#0f0d12;--skyink:#f7f2f4;--org:#c41e4a;--rose:#c41e4a;--blush:#fbeef1;--line:light-dark(#e6dde1,#2b2530);--panel:light-dark(#fbf5f7,#1a161e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px;line-height:1.2}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--org);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="rose" viewBox="-32 -32 64 64"><g>
+<ellipse cx="0" cy="-13" rx="10.5" ry="16" fill="currentColor" transform="rotate(0)"/><ellipse cx="0" cy="-13" rx="10.5" ry="16" fill="currentColor" transform="rotate(72)"/><ellipse cx="0" cy="-13" rx="10.5" ry="16" fill="currentColor" transform="rotate(144)"/><ellipse cx="0" cy="-13" rx="10.5" ry="16" fill="currentColor" transform="rotate(216)"/><ellipse cx="0" cy="-13" rx="10.5" ry="16" fill="currentColor" transform="rotate(288)"/>
+<ellipse cx="0" cy="-7" rx="7" ry="10" fill="#c41e4a" transform="rotate(36)"/><ellipse cx="0" cy="-7" rx="7" ry="10" fill="#c41e4a" transform="rotate(108)"/><ellipse cx="0" cy="-7" rx="7" ry="10" fill="#c41e4a" transform="rotate(180)"/><ellipse cx="0" cy="-7" rx="7" ry="10" fill="#c41e4a" transform="rotate(252)"/><ellipse cx="0" cy="-7" rx="7" ry="10" fill="#c41e4a" transform="rotate(324)"/>
+<path d="M0 -5.5 C5 -5.5 6 3 0 3.5 C-4.5 3.5 -4.5 -2 0 -2 C2 -2 2.2 1 0.3 1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+</g></symbol></defs></svg>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--skyink);border-bottom:1px solid color-mix(in srgb,var(--skyink) 15%,transparent)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em;text-decoration:none;margin-right:auto}
+.mark{width:34px;height:34px;flex:none}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{text-decoration:none;font-weight:500;font-size:15px;padding:6px 0}
+nav .links a:hover{text-decoration:underline}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="mark" viewBox="-32 -32 64 64" aria-hidden="true"><use href="#rose"/></svg><span>Black Rose Digital</span></a>
+    <div class="links"><a href="#how">How it runs</a><a href="#price">Price</a><a href="#record">Track record</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--sky);color:var(--skyink);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(36px,5.2vw,60px)}
+.hero .lede{font-size:18px;max-width:34em}
+.hero .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
+.fact b{display:block;font-family:Sora,sans-serif;font-size:clamp(26px,3vw,34px);line-height:1.1;white-space:nowrap}
+.fact span{font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:24px}
+.cta .note{font-size:15px}
+.rail{position:relative;height:clamp(260px,30vw,340px);margin-top:clamp(28px,4vw,48px)}
+.rail svg{position:absolute;inset:0;width:100%;height:100%}
+.rail text{font:500 14px Inter,sans-serif;fill:var(--skyink)}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>A working prototype of your digital assets idea, in two weeks.</h1>
+        <p class="lede" style="margin-top:18px">Tokenised collateral, a settlement flow, a payments corridor, a compliance report. You bring the use case; you leave with something your board, investors or regulator can see working.</p>
+        <div class="cta"><a class="btn" href="#contact">Book a scoping call</a><span class="note">Free, 30 minutes</span></div>
+      </div>
+      <div class="facts" aria-label="The offer at a glance">
+        <div class="fact"><b>£10,000</b><span>fixed fee</span></div>
+        <div class="fact"><b>10 days</b><span>start to demo</span></div>
+        <div class="fact"><b>Day 5</b><span>first working build</span></div>
+      </div>
+    </div>
+    <div class="rail" id="rail" role="img" aria-label="The sprint drawn as a settlement rail: an asset leg and a cash leg run across ten days and meet at day ten, marked settled."><svg id="railsvg"></svg></div>
+  </div>
+</header>
+
+<style>
+.who .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 56px}
+.who ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.who li{padding:16px 0;border-top:1px solid var(--line)}
+.who li b{display:block;font-family:Sora,sans-serif;font-size:19px;font-weight:600;margin-bottom:4px}
+.who li span{color:var(--mute)}
+@media(max-width:760px){.who .grid,.who ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band who" aria-labelledby="who-h">
+  <div class="wrap grid">
+    <div><h2 id="who-h">For teams with an idea and nothing to show yet</h2><p style="margin-top:14px;color:var(--mute)">Most tokenisation projects stall between the strategy deck and the budget. A prototype gets them unstuck.</p></div>
+    <ul>
+      <li><b>Banks and custodians</b><span>Testing tokenised collateral, DvP or on-chain settlement.</span></li>
+      <li><b>Fintechs and payment firms</b><span>Needing a demo before a funding round or partner pitch.</span></li>
+      <li><b>Central banks and regulators</b><span>Exploring CBDC, virtual asset tax or supervisory reporting.</span></li>
+      <li><b>Exchanges and market infrastructure</b><span>Proving a new product before committing build budget.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.how{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:20px}
+.step .d{font-family:Sora,sans-serif;font-size:15px;font-weight:600;color:var(--mute);white-space:nowrap}
+.step h3{margin:6px 0 8px}
+.step p{font-size:15px;color:var(--mute)}
+.step.last{border-color:var(--org)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">Ten working days, four stages, one demo</h2>
+    <div class="steps">
+      <div class="step"><div class="d">Days 1–2</div><h3>Discover</h3><p>Workshop the use case, users, constraints and what success looks like. Agree the demo scenario.</p></div>
+      <div class="step"><div class="d">Days 3–4</div><h3>Design</h3><p>Architecture, data model and settlement flow. You sign off before the build starts.</p></div>
+      <div class="step"><div class="d">Days 5–8</div><h3>Build</h3><p>A working prototype, with a live review mid-way so you can steer.</p></div>
+      <div class="step last"><div class="d">Days 9–10</div><h3>Prove and hand over</h3><p>Demo to your stakeholders, then hand over the code, architecture and roadmap.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.price .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start}
+.big{font-family:Sora,sans-serif;font-size:clamp(44px,6vw,64px);font-weight:600;line-height:1}
+.terms{color:var(--mute);margin-top:10px}
+.deliv{list-style:none;margin:24px 0 0;padding:0}
+.deliv li{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px}
+.deliv b{font-weight:600}
+.deliv span{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+th.n{text-align:right}
+tr.hl td{background:color-mix(in srgb,var(--org) 12%,transparent)}
+.credit{margin-top:14px;font-size:15px}
+@media(max-width:860px){.price .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.deliv li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band price" id="price" aria-labelledby="price-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="price-h">One fixed fee</h2>
+      <div class="big" style="margin-top:18px">£10,000</div>
+      <p class="terms">Excluding VAT. 50% on booking, 50% on handover.</p>
+      <ul class="deliv">
+        <li><b>Working prototype</b><span>Clickable and demo-ready, covering the agreed scenario.</span></li>
+        <li><b>Architecture pack</b><span>Components, data model, settlement and integration flows.</span></li>
+        <li><b>Source code</b><span>The full repository, yours to keep.</span></li>
+        <li><b>Production roadmap</b><span>Phased plan with effort, cost range and key risks.</span></li>
+        <li><b>Stakeholder demo</b><span>A live walkthrough for your board, investors or regulator.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>If you go on to build it</h3>
+      <p style="margin:8px 0 16px;color:var(--mute)">Each stage after the sprint is quoted from the roadmap. Starting prices:</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Stage</th><th>Typical length</th><th class="n">From</th></tr></thead>
+          <tbody>
+            <tr class="hl"><td>Prototype sprint</td><td>2 weeks</td><td class="n">£10,000</td></tr>
+            <tr><td>MVP build</td><td>6–8 weeks</td><td class="n">£40,000</td></tr>
+            <tr><td>Production build</td><td>3–4 months</td><td class="n">£90,000</td></tr>
+            <tr><td>Ongoing support</td><td>Monthly</td><td class="n">£4,000 / mo</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="credit">The full sprint fee is credited against an MVP build that starts within 60 days.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.record{background:var(--panel)}
+.record .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 56px;align-items:start}
+.proof{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.proof li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.proof b{display:block;font-family:Sora,sans-serif;font-size:18px;font-weight:600;line-height:1.25;margin-bottom:4px}
+.proof span{font-size:15px;color:var(--mute)}
+.demo{margin-top:24px;padding:18px 20px;border-left:4px solid var(--org);background:var(--bg)}
+@media(max-width:860px){.record .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band record" id="record" aria-labelledby="rec-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="rec-h">Built by someone who has shipped this in production</h2>
+      <p style="margin-top:14px">Black Rose Digital is led by Christopher Mensah, who has delivered DvP settlement where the cash leg is central bank money, not just prototypes of it.</p>
+      <div class="demo">
+        <h3>See it working</h3>
+        <p style="margin-top:6px;color:var(--mute)">The Collateral Mobility Desk is a tokenised collateral prototype mapped to ISDA CDM, built the same way a sprint is. Ask for a live walkthrough on your scoping call, or browse the code on <a href="https://github.com/blackrosedigital">GitHub</a>.</p>
+      </div>
+    </div>
+    <ul class="proof">
+      <li><b>Central bank DvP</b><span>Settlement infrastructure delivered for two West African central banks.</span></li>
+      <li><b>Live on Hedera mainnet</b><span>A Digital Assets Platform running in production.</span></li>
+      <li><b>VASP tax compliance</b><span>A platform for collecting tax from virtual asset service providers, live in production.</span></li>
+      <li><b>12 years at LSE</b><span>Solution Delivery Lead and Technical Architect at the London Stock Exchange.</span></li>
+      <li><b>HederaCon 2026</b><span>Panelist on cross-border payments.</span></li>
+      <li><b>Host, AI-Crypto Coffee Club</b><span>A podcast on where AI and digital assets meet.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--sky);color:var(--skyink)}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.contact p{font-size:18px;margin-top:12px;max-width:32em}
+.ways{display:grid;gap:10px}
+.ways a.row{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:6px;background:#fff;color:#0f0d12;text-decoration:none;font-weight:500}
+.ways a.row span{color:#5b5866;overflow-wrap:anywhere;text-align:right}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+@media(max-width:760px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="ct-h">Start with a free scoping call</h2>
+      <p>Thirty minutes to check your use case fits a two-week sprint and agree a start date. Two sprints run each month, so start dates are limited.</p>
+    </div>
+    <div class="ways">
+      <a class="btn" href="#contact" id="book" style="justify-content:center">Book a scoping call</a>
+      <a class="row" href="https://github.com/blackrosedigital">Code samples <span>github.com/blackrosedigital</span></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:8px"><svg class="mark" style="width:22px;height:22px;color:var(--ink)" viewBox="-32 -32 64 64" aria-hidden="true"><use href="#rose"/></svg>Black Rose Digital · Prototyping and technology consulting</span><span>London, United Kingdom</span></div></footer>
+
+<script>
+{
+  const s=document.getElementById('railsvg');
+  const draw=()=>{
+    const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+    const narrow=W<520,padL=8,padR=narrow?70:110,x0=padL,x1=W-padR;
+    const yA=H*0.30,yC=H*0.62,yM=H*0.46,step=(x1-x0)/9;
+    const days=[...Array(10)].map((_,i)=>x0+i*step);
+    const phase=['Discover','Discover','Design','Design','Build','Build','Build','Build','Prove','Prove'];
+    const conv=x0+step*7.2;
+    let g='';
+    // ground ticks
+    g+=`<line x1="${x0}" y1="${H-34}" x2="${x1}" y2="${H-34}" stroke="currentColor" stroke-opacity=".35"/>`;
+    days.forEach((x,i)=>{
+      g+=`<line x1="${x}" y1="${H-40}" x2="${x}" y2="${H-28}" stroke="currentColor" stroke-opacity=".5"/>`;
+      if(!narrow||i%3===0||i===9)g+=`<text x="${x}" y="${H-8}" text-anchor="middle">Day ${i+1}</text>`;
+    });
+    // legs
+    const leg=(y,col,w)=>`<path d="M${x0} ${y} L${conv} ${y} C${conv+step*1.1} ${y} ${days[9]-step*.6} ${yM} ${days[9]} ${yM}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+    g+=leg(yA,'#fbeef1',narrow?10:14);
+    g+=leg(yC,'#c41e4a',narrow?10:14);
+    // tokens on legs
+    days.slice(0,8).forEach((x,i)=>{
+      g+=`<rect x="${x-9}" y="${yA-9}" width="18" height="18" rx="3" fill="#fbeef1" stroke="#0f0d12" stroke-width="2"/>`;
+      g+=`<circle cx="${x}" cy="${yC}" r="9" fill="#c41e4a" stroke="#fbeef1" stroke-width="2"/>`;
+    });
+    g+=`<text x="${x0}" y="${yA-22}" style="font-weight:600">Asset leg: your use case</text>`;
+    g+=`<text x="${x0}" y="${yC+34}" style="font-weight:600">Cash leg: £10,000 fixed</text>`;
+    // phase labels
+    if(!narrow){
+      [['Discover',0,1],['Design',2,3],['Build',4,7],['Prove',8,9]].forEach(([n,a,b])=>{
+        const xm=(days[a]+days[b])/2;g+=`<text x="${xm}" y="${H-52}" text-anchor="middle" fill-opacity=".8">${n}</text>`;
+      });
+    }
+    // settlement point
+    const sx=days[9];
+    g+=`<circle id="pulse" cx="${sx}" cy="${yM}" r="${narrow?20:26}" fill="#c41e4a" opacity=".35"/>`;
+    g+=`<circle cx="${sx}" cy="${yM}" r="${narrow?13:17}" fill="#c41e4a" stroke="#fbeef1" stroke-width="2"/>`;
+    g+=`<path d="M${sx-6} ${yM} l4 5 l8 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+    g+=`<text x="${sx+(narrow?18:24)}" y="${yM-4}" style="font-weight:600">Settled</text>`;
+    g+=`<text x="${sx+(narrow?18:24)}" y="${yM+14}" fill-opacity=".85">${narrow?'Demo':'Demo + handover'}</text>`;
+    s.innerHTML=g;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+<style>
+#pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(.85);opacity:.35}50%{transform:scale(1.25);opacity:.1}}
+.rail{color:var(--skyink)}
+</style>
+</body>
+</html>
