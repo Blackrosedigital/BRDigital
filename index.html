@@ -46,7 +46,7 @@ nav .links a:hover{text-decoration:underline}
 <nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><svg class="mark" viewBox="-32 -32 64 64" aria-hidden="true"><use href="#mk-light" x="-32" y="-32" width="64" height="64"/></svg><span>Black Rose Digital</span></a>
-    <div class="links"><a href="#how">How it runs</a><a href="#price">Price</a><a href="#record">Track record</a><a href="#contact">Contact</a></div>
+    <div class="links"><a href="#work">Work</a><a href="#how">How it runs</a><a href="#price">Price</a><a href="#record">Track record</a><a href="#contact">Contact</a></div>
   </div>
 </nav>
 
@@ -100,6 +100,55 @@ nav .links a:hover{text-decoration:underline}
       <li><b>Central banks and regulators</b><span>Exploring CBDC, virtual asset tax or supervisory reporting.</span></li>
       <li><b>Exchanges and market infrastructure</b><span>Proving a new product before committing build budget.</span></li>
     </ul>
+  </div>
+</section>
+
+<style>
+.work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 40px}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.case{border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.case .tag{font-size:14px;font-weight:600;color:var(--rose)}
+.case dl{margin:0;display:grid;gap:10px}
+.case dt{font-weight:600;font-size:14px}
+.case dd{margin:0;color:var(--mute);font-size:15px}
+.case .out{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-weight:600}
+@media(max-width:900px){.cases{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="work-h">Delivered work</h2>
+      <p style="color:var(--mute);max-width:34em">Three platforms Christopher has led into production. Client names are withheld under confidentiality; details can be shared under NDA.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <span class="tag">Central banks</span>
+        <h3>Delivery-versus-payment in central bank money</h3>
+        <dl>
+          <div><dt>The problem</dt><dd>Securities and cash moving on separate rails leave settlement risk between the two legs.</dd></div>
+          <div><dt>What was built</dt><dd>DvP settlement infrastructure where the cash leg settles in central bank money, so both legs complete together or not at all.</dd></div>
+        </dl>
+        <p class="out">Delivered for two West African central banks</p>
+      </article>
+      <article class="case">
+        <span class="tag">Digital assets</span>
+        <h3>Digital Assets Platform on Hedera</h3>
+        <dl>
+          <div><dt>The problem</dt><dd>Institutions need to issue and manage tokenised assets on a public network with the controls a regulated market expects.</dd></div>
+          <div><dt>What was built</dt><dd>A Digital Assets Platform running on the Hedera public network.</dd></div>
+        </dl>
+        <p class="out">Live on Hedera mainnet</p>
+      </article>
+      <article class="case">
+        <span class="tag">Tax authorities</span>
+        <h3>VASP tax compliance platform</h3>
+        <dl>
+          <div><dt>The problem</dt><dd>Tax authorities have little visibility of activity through virtual asset service providers, and no practical way to collect on it.</dd></div>
+          <div><dt>What was built</dt><dd>A platform for tax compliance and collection from virtual asset service providers.</dd></div>
+        </dl>
+        <p class="out">Live in production</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -161,18 +210,7 @@ tr.hl td{background:color-mix(in srgb,var(--org) 12%,transparent)}
     </div>
     <div>
       <h3>If you go on to build it</h3>
-      <p style="margin:8px 0 16px;color:var(--mute)">Each stage after the sprint is quoted from the roadmap. Starting prices:</p>
-      <div class="scroll">
-        <table>
-          <thead><tr><th>Stage</th><th>Typical length</th><th class="n">From</th></tr></thead>
-          <tbody>
-            <tr class="hl"><td>Prototype sprint</td><td>2 weeks</td><td class="n">£10,000</td></tr>
-            <tr><td>MVP build</td><td>6–8 weeks</td><td class="n">£40,000</td></tr>
-            <tr><td>Production build</td><td>3–4 months</td><td class="n">£90,000</td></tr>
-            <tr><td>Ongoing support</td><td>Monthly</td><td class="n">£4,000 / mo</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p style="margin:8px 0 0;color:var(--mute)">MVP, production builds and ongoing support are quoted after the sprint, based on the roadmap and the size of the project.</p>
       <p class="credit">The full sprint fee is credited against an MVP build that starts within 60 days.</p>
     </div>
   </div>
@@ -226,6 +264,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     <div>
       <h2 id="ct-h">Start with a free scoping call</h2>
       <p>Thirty minutes to check your use case fits a two-week sprint and agree a start date. Two sprints run each month, so start dates are limited.</p>
+      <p style="font-size:16px">NDA on request before the call. You own the code and deliverables once the sprint is paid for.</p>
     </div>
     <div class="ways">
       <a class="btn" href="mailto:christopher@blackrosedigital.com?subject=Scoping%20call%20%E2%80%94%20prototype%20sprint" id="book" style="justify-content:center">Book a scoping call</a>
@@ -234,7 +273,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     </div>
   </div>
 </section>
-<footer><div class="wrap"><span style="display:flex;align-items:center;gap:8px"><svg class="mark" style="width:22px;height:22px;color:var(--ink)" viewBox="-32 -32 64 64" aria-hidden="true"><use href="#mk-dark" x="-32" y="-32" width="64" height="64"/></svg>Black Rose Digital · Prototyping and technology consulting</span><span>London, United Kingdom</span></div></footer>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:8px"><svg class="mark" style="width:22px;height:22px;color:var(--ink)" viewBox="-32 -32 64 64" aria-hidden="true"><use href="#mk-dark" x="-32" y="-32" width="64" height="64"/></svg>Black Rose Digital · Prototyping and technology consulting</span><span style="display:flex;flex-wrap:wrap;gap:6px 18px"><a href="privacy.html">Privacy</a><a href="terms.html">Terms of business</a><span>London, United Kingdom</span></span></div></footer>
 
 <script>
 {
