@@ -223,6 +223,7 @@ tr.hl td{background:color-mix(in srgb,var(--org) 12%,transparent)}
 .proof li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
 .proof b{display:block;font-family:Sora,sans-serif;font-size:18px;font-weight:600;line-height:1.25;margin-bottom:4px}
 .proof span{font-size:15px;color:var(--mute)}
+.proof li:last-child:nth-child(odd){grid-column:1/-1}
 .demo{margin-top:24px;padding:18px 20px;border-left:4px solid var(--org);background:var(--bg)}
 @media(max-width:860px){.record .grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.proof{grid-template-columns:minmax(0,1fr)}}
@@ -230,7 +231,7 @@ tr.hl td{background:color-mix(in srgb,var(--org) 12%,transparent)}
 <section class="band record" id="record" aria-labelledby="rec-h">
   <div class="wrap grid">
     <div>
-      <h2 id="rec-h">Built by someone who has shipped this in production</h2>
+      <h2 id="rec-h">Built by a team that has shipped this in production</h2>
       <p style="margin-top:14px">Black Rose Digital has delivered DvP settlement where the cash leg is central bank money, not just prototypes of it.</p>
       <div class="demo">
         <h3>See it working</h3>
@@ -241,9 +242,8 @@ tr.hl td{background:color-mix(in srgb,var(--org) 12%,transparent)}
       <li><b>Central bank DvP</b><span>Settlement infrastructure delivered for two West African central banks.</span></li>
       <li><b>Live on Hedera mainnet</b><span>A Digital Assets Platform running in production.</span></li>
       <li><b>VASP tax compliance</b><span>A platform for collecting tax from virtual asset service providers, live in production.</span></li>
-      <li><b>12 years at LSE</b><span>Solution Delivery Lead and Technical Architect at the London Stock Exchange.</span></li>
       <li><b>HederaCon 2026</b><span>Panelist on cross-border payments.</span></li>
-      <li><b>Host, AI-Crypto Coffee Club</b><span>A podcast on where AI and digital assets meet.</span></li>
+      <li><b>AI-Crypto Coffee Club</b><span>Our podcast on where AI and digital assets meet.</span></li>
     </ul>
   </div>
 </section>
